@@ -1,0 +1,11 @@
+# dsh-vomit-judge · 误食催吐判断
+
+## 工具
+
+- `vomit_judge`：误食催吐判断：按参数返回宠物急救护理方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-vomit-judge
+```
